@@ -5,6 +5,7 @@ Release:    1
 License:    GPLv2+
 URL:        https://github.com/sailfishos/oprofile
 Source0:    %{name}-%{version}.tar.gz
+Patch1:     0001-oprofile-Fix-building-with-2.47-and-newer.patch
 
 Requires(pre): shadow-utils
 BuildRequires: pkgconfig(popt)
